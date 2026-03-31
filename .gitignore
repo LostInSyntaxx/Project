@@ -1,0 +1,18 @@
+# Build artifacts
+x64/
+Debug/
+Release/
+*.exe
+*.ilk
+*.pdb
+*.obj
+
+# IDE files
+.vs/
+*.vcxproj.user
+*.sln
+*.slnx
+imgui.ini
+
+# Misc
+ค่าโปร.txt
